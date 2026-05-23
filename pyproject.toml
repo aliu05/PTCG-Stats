@@ -1,0 +1,9 @@
+[project]
+name = "ptcg-stats"
+version = "0.1.0"
+description = "Local Pokemon TCG Live log storage and stats tooling."
+
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
